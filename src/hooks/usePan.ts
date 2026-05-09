@@ -4,8 +4,13 @@ import {
   useState,
 } from 'react'
 
-import type { Product } from '../interfaces/Interfaces'
-import type { Category } from '../types/types.index'
+import type { 
+  Product
+} from '../interfaces/interfaces.index'
+
+import type { 
+  Category
+ } from '../types/types.index'
 
 // ─── Constants ────────────────────────────────────────────────────────────────
 
@@ -20,7 +25,7 @@ const SAMPLE_PRODUCTS: Product[] = [
     descripcion: 'Pan crujiente con miga suave y corteza dorada.',
     precio: 2400,
     categoria: 'Pan',
-    imagen: 'https://images.unsplash.com/photo-1512058564366-c9e5f37b2e8c?auto=format&fit=crop&w=800&q=80',
+    imagen: 'https://tse1.explicit.bing.net/th/id/OIP.Yjq5cOq05zfurOiSEvEnywHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3',
   },
   {
     id: 'p2',
@@ -28,7 +33,7 @@ const SAMPLE_PRODUCTS: Product[] = [
     descripcion: 'Dulce y tierna, ideal para el desayuno.',
     precio: 1800,
     categoria: 'Pastel',
-    imagen: 'https://images.unsplash.com/photo-1559628233-5576f9ae6705?auto=format&fit=crop&w=800&q=80',
+    imagen: 'https://imag.bonviveur.com/presentacion-final-del-glaseado-perfecto-blanco-de-croissants.jpg',
   },
   {
     id: 'p3',
@@ -44,7 +49,7 @@ const SAMPLE_PRODUCTS: Product[] = [
     descripcion: 'Crujiente con trozos de avena y chispas de chocolate.',
     precio: 1200,
     categoria: 'Galleta',
-    imagen: 'https://images.unsplash.com/photo-1505253214955-3d7ff951d5a2?auto=format&fit=crop&w=800&q=80',
+    imagen: 'https://uploads.candelaestereo.com/1/2021/10/receta-de-galletas-de-avena-deliciosas-y-nutritivas-destacada.jpg',
   },
 ]
 
