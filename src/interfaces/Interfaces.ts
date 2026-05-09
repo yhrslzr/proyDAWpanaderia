@@ -1,6 +1,6 @@
 import type { 
   Category 
-} from '../types/types.index';
+} from '../types/types.index'
 
 export interface Product {
   id: string
